@@ -43,3 +43,17 @@ This repository presents a high-level overview of the project. Proprietary compa
 ---
 
 *Developed as part of my industrial internship experience.*
+
+
+## 🔄 Project Workflow
+
+The project follows this general workflow:
+
+1. **Data Collection** – Collect measurement reports from inspection machines.
+2. **Data Processing** – Process, parse, and validate the collected measurement data using Python.
+3. **Data Storage** – Store processed records in an SQLite database.
+4. **Statistical Analysis** – Perform SPC, Cp/Cpk, trend analysis, TTF estimation, and machine stability analysis.
+5. **Data Visualization** – Present quality and machine performance insights through an interactive Power BI dashboard.
+
+### 📈 Expected Outcome
+A structured approach to measurement data analysis that supports quality monitoring, process evaluation, and data-driven decision-making.
